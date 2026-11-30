@@ -116,7 +116,7 @@ doctype_js = {
 
 override_doctype_class = {
 	# "ToDo": "custom_app.overrides.CustomToDo",
-    "Payment Entry": "united_chemie.united_chemie.override.override_doctype_class.payment_entry.PaymentEntry",
+    # "Payment Entry": "united_chemie.united_chemie.override.override_doctype_class.payment_entry.PaymentEntry",
     "Sales Order": "united_chemie.united_chemie.override.override_doctype_class.custom_sales_order.CustomSalesOrder",
     "Ball Mill Data Sheet" : "united_chemie.united_chemie.override.override_doctype_class.ball_mill_data_sheet.BallMillDataSheet",
     "Exchange Rate Revaluation": "united_chemie.united_chemie.override.override_doctype_class.exchange_rate_revaluation.CustomExchangeRateRevaluation"
