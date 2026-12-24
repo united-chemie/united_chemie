@@ -261,6 +261,10 @@ ItemGSTDetails.update_item_tax_details = update_item_tax_details_
 # from united_chemie.united_chemie.override.asset import custom_get_depreciation_amount
 # asset_depreciation_schedule.get_depreciation_amount = custom_get_depreciation_amount
 
+from erpnext.controllers.accounts_controller import AccountsController
+from united_chemie.united_chemie.override.override_doctype_class.accounts_controller import CustomAccountsController
+AccountsController.validate_company_linked_addresses = CustomAccountsController.validate_company_linked_addresses
+
 from finbyzerp.finbyzerp.doc_events import stock_entry
 from united_chemie.united_chemie.override.stock_entry_override import custom_create_quality_inspection_entry
 stock_entry.create_quality_inspection_entry = custom_create_quality_inspection_entry
