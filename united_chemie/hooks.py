@@ -256,6 +256,10 @@ ItemGSTDetails.get_item_tax_detail = get_item_tax_detail_
 ItemGSTDetails.set_item_wise_tax_details = set_item_wise_tax_details_
 ItemGSTDetails.update_item_tax_details = update_item_tax_details_
 
+from erpnext.controllers.accounts_controller import AccountsController
+from united_chemie.united_chemie.override.override_doctype_class.accounts_controller import CustomAccountsController
+AccountsController.validate_company_linked_addresses = CustomAccountsController.validate_company_linked_addresses
+
 
 from erpnext.assets.doctype.asset_depreciation_schedule import asset_depreciation_schedule
 from united_chemie.united_chemie.override.asset import custom_get_depreciation_amount
