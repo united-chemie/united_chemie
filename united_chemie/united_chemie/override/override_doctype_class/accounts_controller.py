@@ -43,7 +43,7 @@ class CustomAccountsController(AccountsController):
         purchase_doctypes = ("Purchase Order", "Purchase Receipt", "Purchase Invoice", "Supplier Quotation")
 
         if self.doctype in sales_doctypes:
-            address_fields = ["dispatch_address_name", "company_address"]
+            address_fields = []
         elif self.doctype in purchase_doctypes:
             address_fields = []
 
