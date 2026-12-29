@@ -141,7 +141,10 @@ doc_events = {
         "validate": "united_chemie.united_chemie.doc_events.stock_entry.validate",
     },
     "Purchase Invoice": {
-        "validate": "united_chemie.united_chemie.doc_events.purchase_invoice.validate_conversion_rate_purchase_invoice",
+        "validate": [
+            "united_chemie.united_chemie.doc_events.purchase_invoice.validate_conversion_rate_purchase_invoice",
+            "united_chemie.united_chemie.override.tax_withholding.validate_purchase_invoice_tds",
+        ],
         "before_submit": "united_chemie.united_chemie.doc_events.purchase_invoice.validate_conversion_rate_purchase_invoice"
 	}
 }
